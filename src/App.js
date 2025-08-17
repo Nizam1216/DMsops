@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import Add from "./pages/Add";
 
-function App() {
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import SearchSOP from "./pages/SearchSop";
+import SOPRequests from "./pages/SOPRequests";
+import SOPDashboard from "./components/SOPDashboard";
+import AllSops from "./pages/AllSops";
+
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        <Route exact path="/" element={<SOPDashboard />} />
+        <Route exact path="/add" element={<Add />} />
+        <Route exact path="/all" element={<AllSops />} />
+        <Route path="/search" element={<SearchSOP />} />
+        <Route path="/requests" element={<SOPRequests />} />
+      </Routes>
+    </Router>
   );
-}
+};
 
 export default App;

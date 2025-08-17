@@ -11,3 +11,21 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.btn-primary{
+  background-color: rgb(34, 34, 185);
+  color: white;
+  width: auto;
+  justify-items: center;
+}
+.btn-success{
+  background-color: rgb(6, 116, 5);
+  color: white;
+  width: auto;
+  justify-items: center;
+}
+btn-secondary{
+  background-color: rgb(170, 170, 158);
+  color: rgb(0, 0, 0);
+  width: auto;
+  justify-items: center;
+}
